@@ -1,0 +1,20 @@
+name: HaskTopRank
+version: 1.0.0
+main: com.hask.toprank.HaskTopRank
+author: HaskDev
+description: Dynamic ranking holograms powered by PlaceholderAPI
+api-version: 1.8
+depend: [PlaceholderAPI, HolographicDisplays]
+softdepend: [Citizens, MistImperialFactions]
+
+commands:
+  htr:
+    description: HaskTopRank commands
+    aliases: [hasktop, toprank]
+    usage: /htr <create|set|title|order|remove|list|movehere|refresh>
+    permission: hasktop.admin
+
+permissions:
+  hasktop.admin:
+    description: Acesso total aos comandos do HaskTopRank
+    default: op
